@@ -1,0 +1,6 @@
+<extension version="1">
+  <name>AirflowUpdater</name>
+  <description>Updates airflow block parameters based on user supplied values.</description>
+  <version>1.1.0</version>
+  <vendor>Automatic Controls Equipment Systems, LLC.</vendor>
+</extension>
